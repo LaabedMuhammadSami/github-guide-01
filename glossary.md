@@ -1,0 +1,5 @@
+- **Repository**: a folder that stores a project and its full history.
+- **Commit**: a saved snapshot of changes, with a message.
+- **Branch**: a separate line of work that does not affect main.
+- **Pull request**: a request to merge your branch into another one.
+- **Merge**: combining the changes of one branch into another.
